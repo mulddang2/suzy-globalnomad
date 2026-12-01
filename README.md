@@ -9,6 +9,11 @@
 
 <br>
 
+| 구분 | 링크 | 비고 |
+| :--- | :--- | :--- |
+| **Live Service** | [서비스 바로가기](https://globalnomard.netlify.app/) | Next.js 16 · React 19 개인 리팩토링 버전 |
+| **Troubleshooting** | [트러블슈팅 기록 보기](https://github.com/mulddang2/suzy-globalnomad#troubleshooting-%EF%B8%8F) | Next.js SSR 환경 미디어쿼리 Hydration Mismatch 원인 분석 및 해결 기록 |
+| **Legacy (Team)** | [팀 원본 배포](https://codeit-globalnomad.vercel.app/main?page=1) · [팀 원본 GitHub](https://github.com/4-2-GlobalNomad/codeit-globalnomad) | 코드잇 프론트엔드 10기 팀 프로젝트 원본 |
 ## 프로젝트 소개
 
 사용자가 판매자와 체험자 모두 될 수 있는 플랫폼으로, 캘린더, 지도 및 주소 관련 기능을 구현한 체험 상품 예약 프로젝트 입니다.
